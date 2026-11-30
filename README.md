@@ -33,8 +33,8 @@ Each week is a group of rows: the week row is the heading, and the classes under
 | ❌ | 25 Oct 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Session 8: Statistics II: Inference & Experimentation** | Hypothesis testing (z-test, t-test, chi-square), p-values, confidence intervals, multiple testing corrections. Project: A/B test analysis, feature impact validation | ❌ |
 | ❌ | 28 Oct 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Doubt-Clearing Session** | Questions from weekend classes, assignment debugging, revision, project support | ❌ |
 | **Week 5** | **31 Oct–01 Nov 2026** | | | |
-| ✅ | 31 Oct 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Session 9: Live Practice Session** | There is 40 questions that was live practice session | 🟩 ✅ Completed  |
-| ✅ | 01 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Session 10: OOP Class, Object** | Class , Object, Abstruct, polymorphism | 🟩 ✅ Completed  |
+| ✅ | 31 Oct 2026 | &nbsp;&nbsp;&nbsp;&nbsp; [**Session 9: Live Practice Session**](https://github.com/anowercs/LogicMojo-AI-ML--Sept26-Anower/tree/main/Day_07_31_Oct_26_C7_Live_Practice_Session) | There is 40 questions that was live practice session | 🟩 ✅ Completed  |
+| ✅ | 01 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; [**Session 10: OOP Class, Object**](https://github.com/anowercs/LogicMojo-AI-ML--Sept26-Anower/tree/main/Day_08_1_Nov_26_C8_OOP) | Class , Object, Abstruct, polymorphism | 🟩 ✅ Completed  |
 | ❌ | 04 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Doubt-Clearing Session** | Questions from weekend classes, assignment debugging, revision, project support | ❌ |
 | **Week 6** | **07–08 Nov 2026** | | | |
 | ❌ | 07 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Session 11: Math I: Calculus & Optimization** | Derivatives, chain rule, gradients, loss functions, gradient descent, convexity. Project: model training, hyperparameter tuning | Diwali leaves |
