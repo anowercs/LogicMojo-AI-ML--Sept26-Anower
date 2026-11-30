@@ -45,8 +45,21 @@ Each week is a group of rows: the week row is the heading, and the classes under
 | | 15 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Session 14: Time Series & Forecasting** | Autocorrelation, seasonality, ARIMA, trend analysis, moving averages, stationarity. Project: demand forecasting, anomaly detection | ⬜ Planned |
 | | 18 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Doubt-Clearing Session** | Questions from weekend classes, assignment debugging, revision, project support | ⬜ Planned |
 | **Week 8** | **21–22 Nov 2026** | | | |
-| ✅ | 21 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Session 15: Probability and Statistics** |  | 🟩 ✅ Completed |
-| ✅ | 22 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Session 16: Probability and Statistics** |  | 🟩 ✅ Completed  |
+| ✅ | 21 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; [**Session 15: Probability and Statistics**](https://github.com/anowercs/LogicMojo-AI-ML--Sept26-Anower/tree/main/Day_09_21_Nov_26_C9_Statistics) | Statistics: three areas
+Descriptive statistics
+Mean / average
+Median
+Mode
+Measures of dispersion
+Range
+Variance
+Standard deviation
+Normal distribution
+Binomial distribution
+Poisson distribution
+Compare the three distributions  | 🟩 ✅ Completed |
+| ✅ | 22 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; [**Session 16: Probability and Statistics**](https://github.com/anowercs/LogicMojo-AI-ML--Sept26-Anower/tree/main/Day_10_22_Nov_26_C10_Statistics) | Mean, Median and Mode in distribution shapes
+PMF — Probability Mass Function,CDF — Cumulative Distribution Function, Population and Sample, Hypothesis Testing, Null and Alternative Hypotheses,Three Forms of Alternative Hypothesis,Significance Level (α), Test Statistic — Z-test, P-value and Decision, Type I and Type II Errors | 🟩 ✅ Completed  |
 | | 25 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Doubt-Clearing Session** | Questions from weekend classes, assignment debugging, revision, project support | ⬜ Planned |
 | **Week 9** | **28–29 Nov 2026** | | | |
 | | 28 Nov 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Session 17: Pandas I: DataFrames & Manipulation** | DataFrames, Series, reading CSV/Parquet/SQL, indexing (loc/iloc), filtering, groupby, joins. Project: ETL pipelines, data exploration, merging datasets | ⬜ Planned |
