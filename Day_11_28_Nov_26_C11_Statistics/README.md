@@ -22,6 +22,8 @@
 
 # 1. Hypothesis Testing
 
+## 1.1 What is a hypothesis?
+
 Hypothesis testing is a statistical method used to make decisions or draw conclusions about a population based on sample data.
 
 ### Hypotheses
@@ -34,16 +36,14 @@ The **significance level ($\alpha$)** is the threshold for how much risk of a fa
 * If $p\text{-value} \le \alpha \rightarrow$ **Reject $H_0$** (The result is statistically significant).
 * If $p\text{-value} > \alpha \rightarrow$ **Fail to reject $H_0$** (Not enough evidence to support $H_1$).
 
----
-
 ### Population vs. sample
 
 | Term | Meaning | Example |
 |---|---|---|
 | Population | The complete group we want to understand | All deliveries made by a company |
 | Sample | A smaller group selected from the population | 100 recorded deliveries |
-| Population mean (\(\mu\)) | True average of the population | True average delivery time |
-| Sample mean (\(\bar{x}\)) | Average calculated from the sample | Average time from 100 deliveries |
+| Population mean ($\mu$) | True average of the population | True average delivery time |
+| Sample mean ($\bar{x}$) | Average calculated from the sample | Average time from 100 deliveries |
 
 A sample provides evidence about a population, but it does not automatically tell us the exact population value.
 
@@ -136,8 +136,8 @@ Compare the p-value with the significance level:
 
 | Condition | Statistical decision | Meaning |
 |---|---|---|
-| \(p \leq \alpha\) | Reject \(H_0\) | Evidence is statistically significant at the chosen level |
-| \(p > \alpha\) | Fail to reject \(H_0\) | Insufficient evidence to reject the null hypothesis |
+| $p \leq \alpha$ | Reject $H_0$ | Evidence is statistically significant at the chosen level |
+| $p > \alpha$ | Fail to reject $H_0$ | Insufficient evidence to reject the null hypothesis |
 
 Example, using \(\alpha = 0.05\):
 
@@ -247,10 +247,10 @@ Power is the probability that a test correctly rejects a false null hypothesis.
 
 | Reality | Our decision | Outcome |
 |---|---|---|
-| \(H_0\) is true | Do not reject \(H_0\) | Correct decision |
-| \(H_0\) is true | Reject \(H_0\) | Type I error — false positive |
-| \(H_0\) is false | Reject \(H_0\) | Correct detection |
-| \(H_0\) is false | Do not reject \(H_0\) | Type II error — false negative |
+| $H_0$ is true | Do not reject $H_0$ | Correct decision |
+| $H_0$ is true | Reject $H_0$ | Type I error — false positive |
+| $H_0$ is false | Reject $H_0$ | Correct detection |
+| $H_0$ is false | Do not reject $H_0$ | Type II error — false negative |
 
 ### Memory trick
 
@@ -326,9 +326,9 @@ The alternative hypothesis points to the left tail.
 
 | Test | Alternative hypothesis | Research question |
 |---|---|---|
-| Two-tailed | \(\mu \ne 170\) | Is the mean different from 170? |
-| Right-tailed | \(\mu > 170\) | Is the mean greater than 170? |
-| Left-tailed | \(\mu < 170\) | Is the mean smaller than 170? |
+| Two-tailed | $\mu \ne 170$ | Is the mean different from 170? |
+| Right-tailed | $\mu > 170$ | Is the mean greater than 170? |
+| Left-tailed | $\mu < 170$ | Is the mean smaller than 170? |
 
 **Important:** Decide the direction before looking at the results. Do not choose a one-tailed test afterwards just because the observed data point in a convenient direction.
 
@@ -857,34 +857,34 @@ else:
 
 | Symbol | Meaning |
 |---|---|
-| \(H_0\) | Null hypothesis |
-| \(H_1\) or \(H_a\) | Alternative hypothesis |
-| \(\mu\) | Population mean |
-| \(\bar{x}\) | Sample mean |
-| \(p\) | Population proportion |
-| \(\hat{p}\) | Sample proportion |
-| \(\alpha\) | Significance level |
-| \(\beta\) | Probability of Type II error |
-| \(s\) | Sample standard deviation |
-| \(n\) | Sample size |
-| \(SE\) | Standard error |
-| \(t\) | T-statistic |
-| \(Z\) | Z-statistic |
-| \(df\) | Degrees of freedom |
+| $H_0$ | Null hypothesis |
+| $H_1$ or $H_a$ | Alternative hypothesis |
+| $\mu$ | Population mean |
+| $\bar{x}$ | Sample mean |
+| $p$ | Population proportion |
+| $\hat{p}$ | Sample proportion |
+| $\alpha$ | Significance level |
+| $\beta$ | Probability of Type II error |
+| $s$ | Sample standard deviation |
+| $n$ | Sample size |
+| $SE$ | Standard error |
+| $t$ | T-statistic |
+| $Z$ | Z-statistic |
+| $df$ | Degrees of freedom |
 
 ## 8.2 Important formulas
 
 | Concept | Formula |
 |---|---|
-| Sample proportion | \(\hat{p}=\frac{x}{n}\) |
-| Standard error of one proportion under \(H_0\) | \(SE=\sqrt{\frac{p_0(1-p_0)}{n}}\) |
-| One-proportion Z-statistic | \(Z=\frac{\hat{p}-p_0}{\sqrt{p_0(1-p_0)/n}}\) |
-| One-sample t-statistic | \(t=\frac{\bar{x}-\mu_0}{s/\sqrt{n}}\) |
-| One-sample t-test degrees of freedom | \(df=n-1\) |
-| Conversion rate | \(CR=\frac{\text{Conversions}}{\text{Visitors}}\times100\) |
-| Absolute improvement | \(CR_B-CR_A\) |
-| Relative improvement | \(\frac{CR_B-CR_A}{CR_A}\times100\) |
-| Statistical power | \(1-\beta\) |
+| Sample proportion | $\hat{p}=\frac{x}{n}$ |
+| Standard error of one proportion under $H_0$ | $SE=\sqrt{\frac{p_0(1-p_0)}{n}}$ |
+| One-proportion Z-statistic | $Z=\frac{\hat{p}-p_0}{\sqrt{p_0(1-p_0)/n}}$ |
+| One-sample t-statistic | $t=\frac{\bar{x}-\mu_0}{s/\sqrt{n}}$ |
+| One-sample t-test degrees of freedom | $df=n-1$ |
+| Conversion rate | $CR=\frac{\text{Conversions}}{\text{Visitors}}\times100$ |
+| Absolute improvement | $CR_B-CR_A$ |
+| Relative improvement | $\frac{CR_B-CR_A}{CR_A}\times100$ |
+| Statistical power | $1-\beta$ |
 
 ## 8.3 Statistical Test Selection Table — Which Test Should I Use?
 
