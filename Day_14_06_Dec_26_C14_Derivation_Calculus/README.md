@@ -232,10 +232,8 @@ $$
 Apply the chain rule:
 
 $$
-\frac{dy}{dx}
-=
-\frac{dy}{du}\times\frac{du}{dx}
-=
+\frac{dy}{dx} =
+\frac{dy}{du}\times\frac{du}{dx} =
 2u\times 3
 $$
 
