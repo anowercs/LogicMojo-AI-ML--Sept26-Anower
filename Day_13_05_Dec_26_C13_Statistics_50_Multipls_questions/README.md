@@ -111,13 +111,13 @@ There is no linear association measured by Pearson correlation. A nonlinear rela
 The Pearson correlation coefficient can be calculated using covariance and standard deviations:
 
 $$
-r_{XY} = \frac{\operatorname{Cov}(X,Y)}{\sigma_X \sigma_Y}
+r_{XY} = \frac{\mathrm{Cov}(X,Y)}{\sigma_X \sigma_Y}
 $$
 
 Where:
 
 - $r_{XY}$ = Pearson correlation between X and Y.
-- $\operatorname{Cov}(X,Y)$ = covariance between X and Y.
+- $\mathrm{Cov}(X,Y)$ = covariance between X and Y.
 - $\sigma_X$ = standard deviation of X.
 - $\sigma_Y$ = standard deviation of Y.
 
@@ -153,7 +153,7 @@ It helps us understand the direction of their joint variation.
 The handwritten notes use the sample covariance formula:
 
 $$
-\operatorname{Cov}(X,Y) =
+\mathrm{Cov}(X,Y) =
 \frac{\sum_{i=1}^{n}(X_i-\bar X)(Y_i-\bar Y)}{n-1}
 $$
 
@@ -191,7 +191,7 @@ The formula shown in the notes is for **sample covariance**. It uses $n-1$ in th
 When calculating covariance for an entire population rather than estimating it from a sample, the population formula uses $N$:
 
 $$
-\operatorname{Cov}_{population}(X,Y) =
+\mathrm{Cov}_{\text{population}}(X,Y) =
 \frac{\sum_{i=1}^{N}(X_i-\mu_X)(Y_i-\mu_Y)}{N}
 $$
 
@@ -210,7 +210,7 @@ Do not confuse the sample formula with the population formula.
 **Remember:** Correlation is standardized covariance:
 
 $$
-r_{XY} = \frac{\operatorname{Cov}(X,Y)}{\sigma_X \sigma_Y}
+r_{XY} = \frac{\mathrm{Cov}(X,Y)}{\sigma_X \sigma_Y}
 $$
 
 ---
@@ -276,12 +276,12 @@ $$
 There are three observations, so $n=3$.
 
 $$
-\operatorname{Cov}(X,Y) =
+\mathrm{Cov}(X,Y) =
 \frac{20}{3-1}
 $$
 
 $$
-\boxed{\operatorname{Cov}(X,Y)=10}
+\mathrm{Cov}(X,Y)=10
 $$
 
 The covariance is positive. In this small dataset, higher study hours are associated with higher marks.
@@ -296,7 +296,7 @@ The values follow a perfectly straight increasing relationship:
 Therefore:
 
 $$
-\boxed{r=+1}
+r=+1
 $$
 
 This is a perfect positive linear correlation in this example.
@@ -419,7 +419,7 @@ A **residual** is the difference between an actual observed value and the value 
 The handwritten notes give the formula:
 
 $$
-\boxed{\text{Residual} = \text{Actual} - \text{Predicted}}
+\text{Residual} = \text{Actual} - \text{Predicted}
 $$
 
 Or, for observation $i$:
@@ -503,7 +503,7 @@ SSE = 25+25+25
 $$
 
 $$
-\boxed{SSE=75}
+SSE=75
 $$
 
 Why square the residuals?
@@ -557,8 +557,8 @@ For the same dataset and target units, a lower SSE means a smaller total squared
 
 | Concept | Formula |
 |---|---|
-| Pearson correlation | $r_{XY}=\frac{\operatorname{Cov}(X,Y)}{\sigma_X\sigma_Y}$ |
-| Sample covariance | $\operatorname{Cov}(X,Y)=\frac{\sum(X_i-\bar X)(Y_i-\bar Y)}{n-1}$ |
+| Pearson correlation | $r_{XY}=\frac{\mathrm{Cov}(X,Y)}{\sigma_X\sigma_Y}$ |
+| Sample covariance | $\mathrm{Cov}(X,Y)=\frac{\sum(X_i-\bar X)(Y_i-\bar Y)}{n-1}$ |
 | Straight-line equation | $y=mx+c$ |
 | Simple linear regression | $\hat y=\beta_0+\beta_1x$ |
 | Residual | $e_i=y_i-\hat y_i$ |
