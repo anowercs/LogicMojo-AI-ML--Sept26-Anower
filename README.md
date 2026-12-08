@@ -54,7 +54,7 @@ Each week is a group of rows: the week row is the heading, and the classes under
 | | 02 Dec 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Doubt-Clearing Session** | Questions from weekend classes, assignment debugging, revision, project support | ⬜ Planned |
 | **Week 10** | **05–06 Dec 2026** | | | |
 | ✅ | 05 Dec 2026 | &nbsp;&nbsp;&nbsp;&nbsp; [**Session 19: Statistics**](https://github.com/anowercs/LogicMojo-AI-ML--Sept26-Anower/tree/main/Day_13_05_Dec_26_C13_Statistics_50_Multipls_questions) | Statistics: Correlation, Covariance & Linear Regression | 🟩 ✅ Completed  |
-| ✅ | 06 Dec 2026 | &nbsp;&nbsp;&nbsp;&nbsp; [**Session 20: Statistics**](https://github.com/anowercs/LogicMojo-AI-ML--Sept26-Anower/tree/main/Day_14_06_Dec_26_C14_Derivation_Calculus) | Calculus and Gradient Descent for Machine Learning | 🟩 ✅ Completed  |
+| ✅ | 06 Dec 2026 | &nbsp;&nbsp;&nbsp;&nbsp; [**Session 20: Derivatives and Calculus**](https://github.com/anowercs/LogicMojo-AI-ML--Sept26-Anower/tree/main/Day_14_06_Dec_26_C14_Derivation_Calculus) | Calculus and Gradient Descent for Machine Learning | 🟩 ✅ Completed  |
 | | 09 Dec 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Doubt-Clearing Session** | Questions from weekend classes, assignment debugging, revision, project support | ⬜ Planned |
 | **Week 11** | **12–13 Dec 2026** | | | |
 | | 12 Dec 2026 | &nbsp;&nbsp;&nbsp;&nbsp; **Session 21: ML I: Fundamentals & Frameworks** | ML pipeline, supervised vs unsupervised, train/val/test split, cross-validation, scikit-learn workflow. Project: model evaluation, baseline models | ⬜ Planned |
