@@ -236,7 +236,8 @@ $$
 \frac{dy}{dx}
 =
 \frac{dy}{du}\times\frac{du}{dx}
-=2u\times3
+=
+2u\times 3
 $$
 
 Substitute $u=3x+2$:
