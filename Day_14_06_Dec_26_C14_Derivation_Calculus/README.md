@@ -150,8 +150,7 @@ $$
 \begin{bmatrix}
 \frac{\partial f}{\partial x}\\
 \frac{\partial f}{\partial y}
-\end{bmatrix}
-=
+\end{bmatrix} =
 \begin{bmatrix}
 2x\\
 2y
