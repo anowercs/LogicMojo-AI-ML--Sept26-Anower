@@ -16,7 +16,7 @@
 5. [Predicted Values, Residuals and SSE](#5-predicted-values-residuals-and-sse)
 6. [Quick Revision Tables](#6-quick-revision-tables)
 7. [Python Practice](#7-python-practice)
-8. [Class Assessment — 50 MCQs with Full Explanations](#8-class-assessment--50-mcqs-with-full-explanations)
+8. [Class Assessment — 50 MCQs with Answers and Full Option Explanations](#8-class-assessment--50-mcqs-with-answers-and-full-option-explanations)
 
 ---
 
@@ -63,13 +63,13 @@ Important: zero Pearson correlation does not necessarily mean that the variables
 
 ## 1.5 Understanding the correlation coefficient
 
-The Pearson correlation coefficient is commonly represented by \(r\).
+The Pearson correlation coefficient is commonly represented by $r$.
 
 Its value always lies between -1 and +1:
 
-\[
+$$
 -1 \leq r \leq +1
-\]
+$$
 
 The handwritten class notes give the following guide:
 
@@ -94,15 +94,15 @@ These strength labels are general guidelines, not universal cut-offs. Context an
 
 ### How to interpret example values
 
-**Example 1: \(r=+0.8\)**
+**Example 1: $r=+0.8$**
 
 There is a strong positive linear relationship. Higher values of one variable tend to be associated with higher values of the other.
 
-**Example 2: \(r=-0.8\)**
+**Example 2: $r=-0.8$**
 
 There is a strong negative linear relationship. Higher values of one variable tend to be associated with lower values of the other.
 
-**Example 3: \(r=0\)**
+**Example 3: $r=0$**
 
 There is no linear association measured by Pearson correlation. A nonlinear relationship may still exist.
 
@@ -110,16 +110,16 @@ There is no linear association measured by Pearson correlation. A nonlinear rela
 
 The Pearson correlation coefficient can be calculated using covariance and standard deviations:
 
-\[
+$$
 r_{XY} = \frac{\operatorname{Cov}(X,Y)}{\sigma_X \sigma_Y}
-\]
+$$
 
 Where:
 
-- \(r_{XY}\) = Pearson correlation between X and Y.
-- \(\operatorname{Cov}(X,Y)\) = covariance between X and Y.
-- \(\sigma_X\) = standard deviation of X.
-- \(\sigma_Y\) = standard deviation of Y.
+- $r_{XY}$ = Pearson correlation between X and Y.
+- $\operatorname{Cov}(X,Y)$ = covariance between X and Y.
+- $\sigma_X$ = standard deviation of X.
+- $\sigma_Y$ = standard deviation of Y.
 
 Correlation is a **standardized form of covariance**. Dividing by the two standard deviations removes the measurement units, so the coefficient is always between -1 and +1.
 
@@ -152,10 +152,10 @@ It helps us understand the direction of their joint variation.
 
 The handwritten notes use the sample covariance formula:
 
-\[
+$$
 \operatorname{Cov}(X,Y) =
 \frac{\sum_{i=1}^{n}(X_i-\bar X)(Y_i-\bar Y)}{n-1}
-\]
+$$
 
 Where:
 
@@ -176,7 +176,7 @@ For each observation:
 2. Subtract the mean of Y from the Y value.
 3. Multiply the two deviations.
 4. Add all the products.
-5. Divide by \(n-1\) to obtain the sample covariance.
+5. Divide by $n-1$ to obtain the sample covariance.
 
 The product of deviations is important:
 
@@ -184,16 +184,16 @@ The product of deviations is important:
 - Two negative deviations also produce a positive product.
 - One positive and one negative deviation produce a negative product.
 
-## 2.3 Why divide by \(n-1\)?
+## 2.3 Why divide by $n-1$?
 
-The formula shown in the notes is for **sample covariance**. It uses \(n-1\) in the denominator.
+The formula shown in the notes is for **sample covariance**. It uses $n-1$ in the denominator.
 
-When calculating covariance for an entire population rather than estimating it from a sample, the population formula uses \(N\):
+When calculating covariance for an entire population rather than estimating it from a sample, the population formula uses $N$:
 
-\[
+$$
 \operatorname{Cov}_{population}(X,Y) =
 \frac{\sum_{i=1}^{N}(X_i-\mu_X)(Y_i-\mu_Y)}{N}
-\]
+$$
 
 Do not confuse the sample formula with the population formula.
 
@@ -209,9 +209,9 @@ Do not confuse the sample formula with the population formula.
 
 **Remember:** Correlation is standardized covariance:
 
-\[
+$$
 r_{XY} = \frac{\operatorname{Cov}(X,Y)}{\sigma_X \sigma_Y}
-\]
+$$
 
 ---
 
@@ -236,19 +236,19 @@ Let's calculate the sample covariance step by step.
 
 For study hours:
 
-\[
+$$
 \bar X = \frac{1+2+3}{3} = 2
-\]
+$$
 
 For marks:
 
-\[
+$$
 \bar Y = \frac{20+30+40}{3} = 30
-\]
+$$
 
 ## 3.2 Calculate deviations from the means
 
-For every student, calculate \(X_i-\bar X\) and \(Y_i-\bar Y\).
+For every student, calculate $X_i-\bar X$ and $Y_i-\bar Y$.
 
 | Student | X | Y | $X_i-\bar X$ | $Y_i-\bar Y$ |
 |---|---:|---:|---:|---:|
@@ -260,9 +260,9 @@ For every student, calculate \(X_i-\bar X\) and \(Y_i-\bar Y\).
 
 Now calculate:
 
-\[
+$$
 (X_i-\bar X)(Y_i-\bar Y)
-\]
+$$
 
 | Student | X deviation | Y deviation | Product |
 |---|---:|---:|---:|
@@ -273,16 +273,16 @@ Now calculate:
 
 ## 3.4 Calculate sample covariance
 
-There are three observations, so \(n=3\).
+There are three observations, so $n=3$.
 
-\[
+$$
 \operatorname{Cov}(X,Y) =
 \frac{20}{3-1}
-\]
+$$
 
-\[
+$$
 \boxed{\operatorname{Cov}(X,Y)=10}
-\]
+$$
 
 The covariance is positive. In this small dataset, higher study hours are associated with higher marks.
 
@@ -295,9 +295,9 @@ The values follow a perfectly straight increasing relationship:
 
 Therefore:
 
-\[
+$$
 \boxed{r=+1}
-\]
+$$
 
 This is a perfect positive linear correlation in this example.
 
@@ -313,57 +313,57 @@ This is a perfect positive linear correlation in this example.
 
 The handwritten notes use the straight-line equation:
 
-\[
+$$
 y = mx+c
-\]
+$$
 
 In simple linear regression, the same idea is commonly written as:
 
-\[
+$$
 \hat y = \beta_0 + \beta_1 x
-\]
+$$
 
 Where:
 
-- \(x\) = input / independent variable.
-- \(y\) = actual outcome.
-- \(\hat y\) = predicted outcome.
-- \(\beta_0\) = intercept.
-- \(\beta_1\) = slope / coefficient.
+- $x$ = input / independent variable.
+- $y$ = actual outcome.
+- $\hat y$ = predicted outcome.
+- $\beta_0$ = intercept.
+- $\beta_1$ = slope / coefficient.
 
 ## 4.2 Understanding slope and intercept
 
-### Slope (\(\beta_1\))
+### Slope ($\beta_1$)
 
 The slope tells us how much the predicted outcome changes when X increases by one unit.
 
 For example, if the model is:
 
-\[
+$$
 \hat y = 50 + 8x
-\]
+$$
 
 The slope is 8.
 
 This means that for every one-unit increase in X, the predicted Y increases by 8 units.
 
-### Intercept (\(\beta_0\))
+### Intercept ($\beta_0$)
 
 The intercept is the predicted value of Y when X is zero.
 
 In the example:
 
-\[
+$$
 \hat y = 50 + 8x
-\]
+$$
 
 The intercept is 50.
 
-When \(x=0\):
+When $x=0$:
 
-\[
+$$
 \hat y = 50 + 8(0)=50
-\]
+$$
 
 The intercept is a mathematical part of the fitted line. It may or may not have a meaningful real-world interpretation if X = 0 is outside the observed data range.
 
@@ -388,9 +388,9 @@ A regression model tries to produce predictions that are close to the observed v
 
 The handwritten notes show an example in which salary is modeled as a function of experience:
 
-\[
+$$
 \text{Salary} = f(\text{Experience in years})
-\]
+$$
 
 Here:
 
@@ -399,10 +399,10 @@ Here:
 
 A simple linear regression model could be written as:
 
-\[
+$$
 \widehat{\text{Salary}} =
 \beta_0 + \beta_1(\text{Experience})
-\]
+$$
 
 The model estimates an intercept and a coefficient from the available training data.
 
@@ -418,21 +418,21 @@ A **residual** is the difference between an actual observed value and the value 
 
 The handwritten notes give the formula:
 
-\[
+$$
 \boxed{\text{Residual} = \text{Actual} - \text{Predicted}}
-\]
+$$
 
-Or, for observation \(i\):
+Or, for observation $i$:
 
-\[
+$$
 e_i = y_i-\hat y_i
-\]
+$$
 
 Where:
 
-- \(y_i\) = actual observed value.
-- \(\hat y_i\) = predicted value.
-- \(e_i\) = residual.
+- $y_i$ = actual observed value.
+- $\hat y_i$ = predicted value.
+- $e_i$ = residual.
 
 ## 5.2 Interpret the sign of a residual
 
@@ -447,9 +447,9 @@ Where:
 Actual marks = 80  
 Predicted marks = 75
 
-\[
+$$
 e = 80-75=+5
-\]
+$$
 
 The model underpredicted by 5 marks.
 
@@ -458,9 +458,9 @@ The model underpredicted by 5 marks.
 Actual marks = 60  
 Predicted marks = 65
 
-\[
+$$
 e = 60-65=-5
-\]
+$$
 
 The model overpredicted by 5 marks.
 
@@ -474,17 +474,17 @@ The model overpredicted by 5 marks.
 
 The residuals are:
 
-\[
+$$
 5,\ -5,\ 5
-\]
+$$
 
 ## 5.4 Sum of Squared Errors (SSE)
 
 The notes introduce the sum of squared residuals. This is commonly called **Sum of Squared Errors (SSE)** or **Residual Sum of Squares (RSS)**.
 
-\[
+$$
 SSE = \sum_{i=1}^{n}(y_i-\hat y_i)^2
-\]
+$$
 
 In words:
 
@@ -494,17 +494,17 @@ In words:
 
 Using the example:
 
-\[
+$$
 SSE = 5^2 + (-5)^2 + 5^2
-\]
+$$
 
-\[
+$$
 SSE = 25+25+25
-\]
+$$
 
-\[
+$$
 \boxed{SSE=75}
-\]
+$$
 
 Why square the residuals?
 
@@ -640,19 +640,15 @@ print("Predicted marks:", predicted_marks)
 
 For this perfectly linear example, the fitted line is:
 
-\[
+$$
 \hat y = 10 + 10x
-\]
+$$
 
 ---
 
 ## Important note about the source material
 
 The handwritten PDF contains the class material on correlation, covariance, the study-hours/marks example, linear regression, residuals, and squared errors. The 50 MCQs are in the separate assessment DOCX. The question section below is based on that DOCX; it is not content from the handwritten PDF.
-
----
-
-
 
 ---
 
@@ -1230,12 +1226,12 @@ A team tests whether the mean inference latency differs from 100 ms. The populat
 
 **Correct answer: A**
 
-**Explanation:** The question compares one sample mean with a reference mean, the population standard deviation is known, and “differs” means either higher or lower.
+**Explanation:** The question compares one sample mean with a reference mean, the population standard deviation is known, and "differs" means either higher or lower.
 
 - **A — Correct:** A two-sided one-sample z-test matches the question and stated assumptions.
 - **B — Incorrect:** A chi-square goodness-of-fit test compares categorical counts with expected counts.
 - **C — Incorrect:** A paired t-test requires paired measurements and is not appropriate regardless of data.
-- **D — Incorrect:** “Differs” is two-sided. A greater-than alternative would only be appropriate if the research question specifically predicted an increase.
+- **D — Incorrect:** "Differs" is two-sided. A greater-than alternative would only be appropriate if the research question specifically predicted an increase.
 
 ### Q30. Comparing two independent means
 
@@ -1270,7 +1266,7 @@ A team checks whether predicted class (A/B/C) is associated with actual class (A
 
 - **A — Correct:** The chi-square test of independence assesses whether the two categorical variables are associated.
 - **B — Incorrect:** A one-sample t-test compares a numerical sample mean with a reference mean.
-- **C — Incorrect:** “Paired z-test” is not the standard test for this categorical contingency-table question.
+- **C — Incorrect:** "Paired z-test" is not the standard test for this categorical contingency-table question.
 - **D — Incorrect:** A linear regression slope test is not the usual method for testing association between two categorical class labels.
 
 ### Q32. Interpreting a p-value
@@ -1410,7 +1406,7 @@ Which statement best describes statistical power?
 
 **Correct answer: A**
 
-**Explanation:** Power is `1 - β`, where β is the probability of a Type II error for a specified alternative.
+**Explanation:** Power is $1 - \beta$, where $\beta$ is the probability of a Type II error for a specified alternative.
 
 - **A — Correct:** It is the probability that the test detects an effect when the null hypothesis is false in the specified way.
 - **B — Incorrect:** A frequentist test does not assign this probability to the null hypothesis being true.
@@ -1484,10 +1480,10 @@ In simple linear regression predicting house price from area, which statements a
 
 **Explanation:** In simple linear regression, the fitted line is often written as `ŷ = β₀ + β₁x`. The slope describes the fitted change per unit of x, the intercept is the fitted value at x = 0, and residuals are actual minus predicted values.
 
-- **A — Correct:** `β₁` is the estimated change in predicted price for one additional unit of area.
-- **B — Correct:** `β₀` is the model's predicted price when area equals zero, although this may not be meaningful if zero area is outside the data range.
+- **A — Correct:** $\beta_1$ is the estimated change in predicted price for one additional unit of area.
+- **B — Correct:** $\beta_0$ is the model's predicted price when area equals zero, although this may not be meaningful if zero area is outside the data range.
 - **C — Incorrect:** High R-squared describes explained variation in the fitted data; it does not prove causation.
-- **D — Correct:** Residual `eᵢ = yᵢ - ŷᵢ`.
+- **D — Correct:** Residual $e_i = y_i - \hat y_i$.
 
 ### Q44. Identifying a confounder
 
