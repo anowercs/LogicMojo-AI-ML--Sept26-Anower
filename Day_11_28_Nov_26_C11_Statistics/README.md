@@ -1,7 +1,7 @@
-# Statistics for AI/ML — Hypothesis Testing, Z-Test, T-Test & A/B Testing
+# Statistics for AI/ML: Hypothesis Testing, Z-Test, T-Test & A/B Testing
 
-> **Class notes:** 28 November 2026  
-> **Source:** Handwritten theory notes supplied for this class  
+> **Class notes:** 28 November 2026
+> **Source:** Handwritten theory notes supplied for this class
 > **Purpose:** Understand how to use statistical tests to make decisions from data, rather than relying only on intuition.
 
 ---
@@ -27,14 +27,16 @@
 Hypothesis testing is a statistical method used to make decisions or draw conclusions about a population based on sample data.
 
 ### Hypotheses
+
 * **Null Hypothesis ($H_0$):** Represents the status quo, no effect, or no difference (e.g., $P_{\text{new}} = P_{\text{old}}$).
-* **Alternative Hypothesis ($H_1$ or $H_a$):** Represents the claim we are testing for—a real effect or difference (e.g., $P_{\text{new}} \neq P_{\text{old}}$).
+* **Alternative Hypothesis ($H_1$ or $H_a$):** Represents the claim we are testing for, a real effect or difference (e.g., $P_{\text{new}} \neq P_{\text{old}}$).
 
 ### Decision Rule ($p$-value vs. Significance Level $\alpha$)
+
 The **significance level ($\alpha$)** is the threshold for how much risk of a false positive we are willing to accept (commonly set at $\alpha = 0.05$ or $5\%$).
 
-* If $p\text{-value} \le \alpha \rightarrow$ **Reject $H_0$** (The result is statistically significant).
-* If $p\text{-value} > \alpha \rightarrow$ **Fail to reject $H_0$** (Not enough evidence to support $H_1$).
+* If $p\text{-value} \le \alpha$, then **reject $H_0$** (the result is statistically significant).
+* If $p\text{-value} > \alpha$, then **fail to reject $H_0$** (not enough evidence to support $H_1$).
 
 ### Population vs. sample
 
@@ -51,62 +53,62 @@ A sample provides evidence about a population, but it does not automatically tel
 
 Hypothesis testing normally begins with two competing statements.
 
-### Null hypothesis — \(H_0\)
+### Null hypothesis: $H_0$
 
 The **null hypothesis** represents the default assumption. It often says that there is no difference, no effect, or that a population parameter equals a particular value.
 
 Example:
 
-\[
+$$
 H_0: \mu = 30
-\]
+$$
 
 Meaning: the population's average delivery time is 30 minutes.
 
-### Alternative hypothesis — \(H_1\) or \(H_a\)
+### Alternative hypothesis: $H_1$ or $H_a$
 
 The **alternative hypothesis** represents the claim we are looking for evidence to support. It may say that the parameter is different, greater, or smaller than the value in the null hypothesis.
 
 Examples:
 
-\[
+$$
 H_1: \mu \ne 30
-\]
+$$
 
 The average is different from 30.
 
-\[
+$$
 H_1: \mu > 30
-\]
+$$
 
 The average is greater than 30.
 
-\[
+$$
 H_1: \mu < 30
-\]
+$$
 
 The average is smaller than 30.
 
 ### Important interpretation
 
-- \(H_0\) is the starting assumption.
-- \(H_1\) describes the difference or direction being investigated.
-- We use sample data to decide whether there is sufficient evidence to **reject \(H_0\)**.
-- If the evidence is insufficient, we **fail to reject \(H_0\)**. This does not prove that \(H_0\) is true.
+- $H_0$ is the starting assumption.
+- $H_1$ describes the difference or direction being investigated.
+- We use sample data to decide whether there is sufficient evidence to **reject $H_0$**.
+- If the evidence is insufficient, we **fail to reject $H_0$**. This does not prove that $H_0$ is true.
 
 ---
 
 # 2. P-Value and Significance Level
 
-## 2.1 What is the significance level (\(\alpha\))?
+## 2.1 What is the significance level ($\alpha$)?
 
-The **significance level**, written as alpha (\(\alpha\)), is the threshold chosen before conducting a hypothesis test.
+The **significance level**, written as alpha ($\alpha$), is the threshold chosen before conducting a hypothesis test.
 
 A commonly used value is:
 
-\[
+$$
 \alpha = 0.05
-\]
+$$
 
 This means that we accept a 5% risk of rejecting the null hypothesis when it is actually true (a Type I error).
 
@@ -122,7 +124,7 @@ A smaller alpha makes the rejection rule stricter.
 
 ## 2.2 What is the p-value?
 
-The **p-value** is the probability, assuming the null hypothesis is true, of obtaining a test statistic or sample result at least as extreme as the one observed, in the direction specified by the alternative hypothesis.
+The **p-value** is the probability, assuming the null hypothesis is true, of obtaining a test statistic or sample result at least as extreme as the one observed, in the direction(s) specified by the alternative hypothesis.
 
 In simpler words:
 
@@ -139,14 +141,14 @@ Compare the p-value with the significance level:
 | $p \leq \alpha$ | Reject $H_0$ | Evidence is statistically significant at the chosen level |
 | $p > \alpha$ | Fail to reject $H_0$ | Insufficient evidence to reject the null hypothesis |
 
-Example, using \(\alpha = 0.05\):
+Example, using $\alpha = 0.05$:
 
-- If \(p = 0.02\), then \(0.02 < 0.05\): reject \(H_0\).
-- If \(p = 0.08\), then \(0.08 > 0.05\): fail to reject \(H_0\).
+- If $p = 0.02$, then $0.02 < 0.05$: reject $H_0$.
+- If $p = 0.08$, then $0.08 > 0.05$: fail to reject $H_0$.
 
-### What does “statistically significant” mean?
+### What does "statistically significant" mean?
 
-In Bangla, **statistically significant** বলতে বোঝায়: পরিসংখ্যানগত পরীক্ষায় পাওয়া ফলাফলটি শুধু দৈব নমুনাগত ওঠানামার কারণে হয়েছে—এমন ব্যাখ্যার সঙ্গে যথেষ্ট অসামঞ্জস্যপূর্ণ।
+In Bangla, **statistically significant** বলতে বোঝায়: পরিসংখ্যানগত পরীক্ষায় পাওয়া ফলাফলটি শুধু দৈব নমুনাগত ওঠানামার কারণে হয়েছে, এমন ব্যাখ্যার সঙ্গে যথেষ্ট অসামঞ্জস্যপূর্ণ।
 
 It does **not** automatically mean:
 
@@ -161,29 +163,23 @@ Statistical significance and practical importance are different. Always consider
 
 Suppose a company claims that the average delivery time is 30 minutes.
 
-\[
+$$
 H_0: \mu = 30
-\]
+$$
 
-\[
+$$
 H_1: \mu \ne 30
-\]
+$$
 
 We choose:
 
-\[
+$$
 \alpha = 0.05
-\]
+$$
 
 After conducting the test, suppose the p-value is 0.03.
 
-Since:
-
-\[
-0.03 < 0.05
-\]
-
-We reject \(H_0\). The sample provides statistically significant evidence that the population mean delivery time differs from 30 minutes.
+Since $0.03 < 0.05$, we reject $H_0$. The sample provides statistically significant evidence that the population mean delivery time differs from 30 minutes.
 
 Notice that this two-sided test does not tell us, by itself, whether the true mean is higher or lower. We need to inspect the estimate and confidence interval as well.
 
@@ -193,7 +189,7 @@ Notice that this two-sided test does not tell us, by itself, whether the true me
 
 A statistical decision can be wrong. The two main hypothesis-testing errors are Type I and Type II.
 
-## 3.1 Type I error — False Positive
+## 3.1 Type I error: False Positive
 
 A **Type I error** happens when we reject the null hypothesis even though the null hypothesis is actually true.
 
@@ -209,13 +205,13 @@ This is a **false positive**.
 
 The probability of a Type I error is represented by alpha:
 
-\[
+$$
 P(\text{Type I error}) = \alpha
-\]
+$$
 
-If \(\alpha = 0.05\), the test's Type I error rate is 5% under the assumptions of the testing procedure.
+If $\alpha = 0.05$, the test's Type I error rate is 5% under the assumptions of the testing procedure.
 
-## 3.2 Type II error — False Negative
+## 3.2 Type II error: False Negative
 
 A **Type II error** happens when we fail to reject the null hypothesis even though the null hypothesis is actually false.
 
@@ -231,15 +227,15 @@ This is a **false negative**.
 
 The probability of a Type II error is represented by beta:
 
-\[
+$$
 P(\text{Type II error}) = \beta
-\]
+$$
 
 The statistical power of a test is:
 
-\[
+$$
 \text{Power} = 1 - \beta
-\]
+$$
 
 Power is the probability that a test correctly rejects a false null hypothesis.
 
@@ -248,9 +244,9 @@ Power is the probability that a test correctly rejects a false null hypothesis.
 | Reality | Our decision | Outcome |
 |---|---|---|
 | $H_0$ is true | Do not reject $H_0$ | Correct decision |
-| $H_0$ is true | Reject $H_0$ | Type I error — false positive |
+| $H_0$ is true | Reject $H_0$ | Type I error (false positive) |
 | $H_0$ is false | Reject $H_0$ | Correct detection |
-| $H_0$ is false | Do not reject $H_0$ | Type II error — false negative |
+| $H_0$ is false | Do not reject $H_0$ | Type II error (false negative) |
 
 ### Memory trick
 
@@ -271,13 +267,13 @@ Suppose we want to test whether the population's average height is 170 cm.
 
 Use a two-tailed test when we want to know whether the population parameter is **different** from the reference value in either direction.
 
-\[
+$$
 H_0: \mu = 170
-\]
+$$
 
-\[
+$$
 H_1: \mu \ne 170
-\]
+$$
 
 Possible outcomes of interest:
 
@@ -290,17 +286,15 @@ Both directions matter, so the rejection region is split between the two tails o
 
 Use a right-tailed test when we want to investigate whether the parameter is **greater** than the reference value.
 
-\[
+$$
 H_0: \mu = 170
-\]
+$$
 
-\[
+$$
 H_1: \mu > 170
-\]
+$$
 
-Example question:
-
-> Is the average height greater than 170 cm?
+Example question: Is the average height greater than 170 cm?
 
 The alternative hypothesis points to the right tail.
 
@@ -308,17 +302,15 @@ The alternative hypothesis points to the right tail.
 
 Use a left-tailed test when we want to investigate whether the parameter is **smaller** than the reference value.
 
-\[
+$$
 H_0: \mu = 170
-\]
+$$
 
-\[
+$$
 H_1: \mu < 170
-\]
+$$
 
-Example question:
-
-> Is the average height smaller than 170 cm?
+Example question: Is the average height smaller than 170 cm?
 
 The alternative hypothesis points to the left tail.
 
@@ -353,27 +345,27 @@ The class notes show a proportion example:
 
 The sample proportion is:
 
-\[
+$$
 \hat{p} = \frac{x}{n}
-\]
+$$
 
 Where:
 
-- \(\hat{p}\) = sample proportion
-- \(x\) = number of successes
-- \(n\) = total number of observations
+- $\hat{p}$ = sample proportion
+- $x$ = number of successes
+- $n$ = total number of observations
 
 Using the class example:
 
-\[
+$$
 \hat{p} = \frac{65}{1000} = 0.065
-\]
+$$
 
 Convert to a percentage:
 
-\[
+$$
 0.065 \times 100 = 6.5\%
-\]
+$$
 
 The observed sample proportion is therefore **6.5%**.
 
@@ -381,85 +373,71 @@ The observed sample proportion is therefore **6.5%**.
 
 If the question is whether the population proportion differs from 5%, the hypotheses are:
 
-\[
+$$
 H_0: p = 0.05
-\]
+$$
 
-\[
+$$
 H_1: p \ne 0.05
-\]
+$$
 
 If the question is specifically whether the proportion is greater than 5%, the alternative would instead be:
 
-\[
+$$
 H_1: p > 0.05
-\]
+$$
 
 The research question determines which alternative is appropriate.
 
 ## 5.4 Standard error for a one-proportion Z-test
 
-For the null hypothesis \(p=p_0\), the standard error used in the one-proportion Z-test is:
+For the null hypothesis $p = p_0$, the standard error used in the one-proportion Z-test is:
 
-\[
+$$
 SE = \sqrt{\frac{p_0(1-p_0)}{n}}
-\]
+$$
 
 Where:
 
-- \(p_0\) = proportion stated in the null hypothesis
-- \(n\) = sample size
+- $p_0$ = proportion stated in the null hypothesis
+- $n$ = sample size
 
 For this example:
 
-\[
-SE = \sqrt{\frac{0.05(1-0.05)}{1000}}
-\]
-
-\[
-SE = \sqrt{\frac{0.05 \times 0.95}{1000}}
-\]
-
-\[
-SE \approx 0.00689
-\]
+$$
+SE = \sqrt{\frac{0.05(1-0.05)}{1000}} = \sqrt{\frac{0.05 \times 0.95}{1000}} \approx 0.00689
+$$
 
 ## 5.5 Z-statistic
 
-\[
+$$
 Z = \frac{\hat{p}-p_0}{\sqrt{\frac{p_0(1-p_0)}{n}}}
-\]
+$$
 
 Substitute the values:
 
-\[
-Z = \frac{0.065-0.05}{0.00689}
-\]
-
-\[
-Z \approx 2.18
-\]
+$$
+Z = \frac{0.065-0.05}{0.00689} \approx 2.18
+$$
 
 The observed sample proportion is approximately 2.18 standard errors above the null-hypothesis proportion.
 
 A Z-statistic alone is not the final decision. We must use the correct tail(s) to obtain a p-value, then compare it with the chosen significance level.
 
-For example, with a two-tailed test at \(\alpha=0.05\), a Z-statistic of approximately 2.18 gives a p-value of approximately 0.029, so the result is statistically significant at the 5% level.
+For example, with a two-tailed test at $\alpha=0.05$, a Z-statistic of approximately 2.18 gives a p-value of approximately 0.029, so the result is statistically significant at the 5% level.
 
 ## 5.6 Conditions to check
 
 For a one-proportion Z-test, observations should be independent and the sample should be suitable for a normal approximation. A common check is that both expected counts under the null hypothesis are sufficiently large:
 
-\[
-np_0 \geq 10
-\quad \text{and} \quad
-n(1-p_0) \geq 10
-\]
+$$
+np_0 \geq 10 \quad \text{and} \quad n(1-p_0) \geq 10
+$$
 
 For this example:
 
-- \(1000 \times 0.05 = 50\)
-- \(1000 \times 0.95 = 950\)
+- $1000 \times 0.05 = 50$
+- $1000 \times 0.95 = 950$
 
 Both are at least 10.
 
@@ -487,123 +465,91 @@ A one-sample t-test is commonly used when:
 The handwritten notes show the following sample values:
 
 ```python
-delivery_times = [28, 31, 24, 25, 32, 22, 30, 24, 29, 33]
+delivery_times = [28, 31, 29, 35, 32, 27, 30, 24, 29, 33]
 ```
 
 There are 10 observations.
+
+> **Correction note:** The handwritten page's working shows a mean of 30.8, a standard deviation of 2.52, and a t-value of about 1.01. These do not match the listed values. Recalculating from the list gives a mean of 29.8, a standard deviation of 3.16, and t ≈ −0.20. The conclusion (do not reject $H_0$) is unchanged.
 
 We want to investigate whether the average delivery time differs from 30 minutes.
 
 ### Step 1: State the hypotheses
 
-\[
+$$
 H_0: \mu = 30
-\]
+$$
 
-\[
+$$
 H_1: \mu \ne 30
-\]
+$$
 
 This is a two-tailed test because we are checking for a difference in either direction.
 
-### Step 2: Calculate the sample size
+### Step 2: Identify the sample size
 
-\[
-n=10
-\]
+$$
+n = 10
+$$
 
 ### Step 3: Calculate the sample mean
 
-The sample mean is:
-
-\[
-\bar{x} = \frac{\sum x_i}{n}
-\]
-
-For the data:
-
-\[
-\bar{x} = \frac{28+31+24+25+32+22+30+24+29+33}{10}
-\]
-
-\[
-\bar{x} = \frac{278}{10}=27.8
-\]
-
-**Note:** The handwritten page appears to show a mean of 30.8 in the worked calculation, but the listed values add up to 278 and therefore have a mean of 27.8. The calculation below uses the listed observations consistently.
+$$
+\bar{x} = \frac{\sum x_i}{n} = \frac{28+31+29+35+32+27+30+24+29+33}{10} = \frac{298}{10} = 29.8
+$$
 
 ### Step 4: Calculate the sample standard deviation
 
 The sample standard deviation measures how spread out the observations are around the sample mean.
 
-\[
+$$
 s = \sqrt{\frac{\sum (x_i-\bar{x})^2}{n-1}}
-\]
+$$
 
-For these observations:
+The squared deviations from 29.8 sum to 89.6, so:
 
-\[
-s \approx 3.82
-\]
+$$
+s = \sqrt{\frac{89.6}{9}} \approx 3.16
+$$
 
-We use \(n-1\) in the denominator because this is the sample standard deviation.
+We use $n-1$ in the denominator because this is the sample standard deviation.
 
 ### Step 5: Calculate the standard error
 
 The standard error measures the estimated variability of the sample mean.
 
-\[
-SE = \frac{s}{\sqrt{n}}
-\]
-
-\[
-SE = \frac{3.82}{\sqrt{10}}
-\]
-
-\[
-SE \approx 1.21
-\]
+$$
+SE = \frac{s}{\sqrt{n}} = \frac{3.16}{\sqrt{10}} \approx 1.00
+$$
 
 ### Step 6: Calculate the t-statistic
 
 The one-sample t-test formula is:
 
-\[
+$$
 t = \frac{\bar{x}-\mu_0}{s/\sqrt{n}}
-\]
+$$
 
 Where:
 
-- \(\bar{x}\) = sample mean
-- \(\mu_0\) = mean specified by the null hypothesis
-- \(s\) = sample standard deviation
-- \(n\) = sample size
+- $\bar{x}$ = sample mean
+- $\mu_0$ = mean specified by the null hypothesis
+- $s$ = sample standard deviation
+- $n$ = sample size
 
 Substitute the values:
 
-\[
-t = \frac{27.8-30}{3.82/\sqrt{10}}
-\]
-
-\[
-t \approx \frac{-2.2}{1.21}
-\]
-
-\[
-t \approx -1.82
-\]
+$$
+t = \frac{29.8-30}{3.16/\sqrt{10}} = \frac{-0.2}{1.00} \approx -0.20
+$$
 
 ### Step 7: Degrees of freedom
 
 For a one-sample t-test:
 
-\[
-df=n-1
-\]
-
-\[
-df=10-1=9
-\]
+$$
+df = n-1 = 10-1 = 9
+$$
 
 Degrees of freedom help determine the appropriate t-distribution.
 
@@ -611,28 +557,18 @@ Degrees of freedom help determine the appropriate t-distribution.
 
 For a two-tailed test with:
 
-- Significance level: \(\alpha=0.05\)
-- Degrees of freedom: \(df=9\)
+- Significance level: $\alpha=0.05$
+- Degrees of freedom: $df=9$
 
-The approximate critical t-values are:
+The critical t-values are approximately:
 
-\[
+$$
 t_{\text{critical}} = \pm 2.262
-\]
+$$
 
-Our calculated value is approximately:
+Our calculated value is approximately $t=-0.20$ (two-tailed p-value ≈ 0.85).
 
-\[
-t=-1.82
-\]
-
-Since:
-
-\[
--2.262 < -1.82 < 2.262
-\]
-
-We do not reject the null hypothesis at the 5% significance level.
+Since $-2.262 < -0.20 < 2.262$, we do not reject the null hypothesis at the 5% significance level.
 
 **Interpretation:** This sample does not provide sufficient evidence at the 5% level that the population's average delivery time differs from 30 minutes.
 
@@ -644,7 +580,7 @@ This does not prove that the true average is exactly 30 minutes.
 import numpy as np
 from scipy import stats
 
-delivery_times = [28, 31, 24, 25, 32, 22, 30, 24, 29, 33]
+delivery_times = [28, 31, 29, 35, 32, 27, 30, 24, 29, 33]
 
 # Reference mean from the null hypothesis
 reference_mean = 30
@@ -685,17 +621,17 @@ else:
 
 The class notes illustrate a comparison between:
 
-- **Group A:** Old button
-- **Group B:** New button
+- **Group A:** Old button (control group, existing design)
+- **Group B:** New button (treatment group, new design)
 
 A website might show the old button to one group of visitors and the new button to another group. We then compare their conversion rates.
 
-<pre>
+```text
                  A/B Test
                 /       \
            Group A     Group B
           Old button   New button
-</pre>
+```
 
 The aim is to determine whether the new design improves the conversion rate.
 
@@ -712,9 +648,9 @@ Examples:
 
 The conversion rate is:
 
-\[
+$$
 CR = \frac{\text{Number of conversions}}{\text{Total visitors}} \times 100
-\]
+$$
 
 ## 7.3 Class example: old button vs. new button
 
@@ -727,23 +663,15 @@ The handwritten notes show:
 
 ### Step 1: Calculate Group A conversion rate
 
-\[
-CR_A = \frac{100}{1000}\times100
-\]
-
-\[
-CR_A=10\%
-\]
+$$
+CR_A = \frac{100}{1000} \times 100 = 10\%
+$$
 
 ### Step 2: Calculate Group B conversion rate
 
-\[
-CR_B = \frac{125}{1000}\times100
-\]
-
-\[
-CR_B=12.5\%
-\]
+$$
+CR_B = \frac{125}{1000} \times 100 = 12.5\%
+$$
 
 The new button has a higher observed conversion rate.
 
@@ -751,17 +679,9 @@ The new button has a higher observed conversion rate.
 
 Absolute improvement is the difference between the two conversion rates.
 
-\[
-\text{Absolute improvement}=CR_B-CR_A
-\]
-
-\[
-=12.5\%-10\%
-\]
-
-\[
-=2.5 \text{ percentage points}
-\]
+$$
+\text{Absolute improvement} = CR_B - CR_A = 12.5\% - 10\% = 2.5 \text{ percentage points}
+$$
 
 The new button improves the observed conversion rate by **2.5 percentage points**.
 
@@ -769,25 +689,16 @@ The new button improves the observed conversion rate by **2.5 percentage points*
 
 These expressions are not interchangeable:
 
-- 12.5% − 10% = **2.5 percentage points**
+- $12.5\% - 10\% = $ **2.5 percentage points**
 - The relative increase is **25%**
 
 ## 7.5 Relative improvement
 
 Relative improvement compares the change with the original value.
 
-\[
-\text{Relative improvement} =
-\frac{CR_B-CR_A}{CR_A}\times100
-\]
-
-\[
-=\frac{12.5-10}{10}\times100
-\]
-
-\[
-=25\%
-\]
+$$
+\text{Relative improvement} = \frac{CR_B-CR_A}{CR_A} \times 100 = \frac{12.5-10}{10} \times 100 = 25\%
+$$
 
 The new button's observed conversion rate is **25% higher relative to the old button's conversion rate**.
 
@@ -803,21 +714,43 @@ For two independent conversion-rate groups, a common choice is a **two-proportio
 
 The hypotheses for testing whether the rates differ are:
 
-\[
-H_0:p_A=p_B
-\]
+$$
+H_0: p_A = p_B
+$$
 
-\[
-H_1:p_A\ne p_B
-\]
+$$
+H_1: p_A \ne p_B
+$$
 
 If the experiment was designed specifically to test whether the new button increases conversions, the alternative may be:
 
-\[
-H_1:p_B>p_A
-\]
+$$
+H_1: p_B > p_A
+$$
 
-The test result should be evaluated using a chosen significance level and the experiment's design assumptions.
+### Worked result for this example
+
+Pooled conversion rate under $H_0$:
+
+$$
+\bar{p} = \frac{100 + 125}{1000 + 1000} = 0.1125
+$$
+
+Standard error:
+
+$$
+SE = \sqrt{\bar{p}(1-\bar{p})\left(\frac{1}{1000}+\frac{1}{1000}\right)} \approx 0.0141
+$$
+
+Z-statistic:
+
+$$
+Z = \frac{0.125 - 0.10}{0.0141} \approx 1.77
+$$
+
+For a two-tailed test, the p-value is approximately **0.077**.
+
+Since $0.077 > 0.05$, we **fail to reject $H_0$** at the 5% level. The 2.5-point difference is **not statistically significant** with 1,000 visitors per group. The observed improvement may still be real, but this experiment does not provide strong enough evidence to conclude it. A larger sample would be needed to detect an effect this size reliably.
 
 ### Python example: compare two conversion rates
 
@@ -886,20 +819,20 @@ else:
 | Relative improvement | $\frac{CR_B-CR_A}{CR_A}\times100$ |
 | Statistical power | $1-\beta$ |
 
-## 8.3 Statistical Test Selection Table — Which Test Should I Use?
+## 8.3 Statistical Test Selection Table: Which Test Should I Use?
 
 This is one of the most useful tables to remember in statistics. Start by identifying **what you are comparing**: means, proportions, or relationships between categorical variables.
 
 ### A. Tests for comparing means
 
 | What do you want to compare? | Number of groups / samples | Are the groups related? | Common statistical test |
-|---|---:|---|---|
-| Compare one sample mean with a known or hypothesized value | One sample vs. one reference value | Not applicable | **One-sample t-test** (population standard deviation unknown) |
-| Compare one sample mean with a reference value when population standard deviation is known | One sample vs. one reference value | Not applicable | **One-sample Z-test** |
-| Compare the means of two separate groups, such as treatment group vs. control group | Two groups | No — independent groups | **Independent-samples t-test** (two-sample t-test) |
-| Compare the means of the same participants before and after a treatment | Two measurements | Yes — paired measurements | **Paired-samples t-test** (dependent t-test) |
-| Compare means across three or more independent groups | Three or more groups | No — independent groups | **One-way ANOVA** |
-| Compare measurements across three or more related conditions or time points | Three or more measurements | Yes — repeated measurements on the same subjects | **Repeated-measures ANOVA** |
+|---|---|---|---|
+| Compare one sample mean with a hypothesized value, population standard deviation unknown | One sample vs. one reference value | Not applicable | **One-sample t-test** |
+| Compare one sample mean with a reference value, population standard deviation known | One sample vs. one reference value | Not applicable | **One-sample Z-test** |
+| Compare the means of two separate groups, such as treatment vs. control | Two groups | No, independent groups | **Independent-samples t-test** (two-sample t-test) |
+| Compare the means of the same participants before and after a treatment | Two measurements | Yes, paired measurements | **Paired-samples t-test** (dependent t-test) |
+| Compare means across three or more independent groups | Three or more groups | No, independent groups | **One-way ANOVA** |
+| Compare measurements across three or more related conditions or time points | Three or more measurements | Yes, repeated measurements on the same subjects | **Repeated-measures ANOVA** |
 
 **Examples**
 
@@ -956,8 +889,6 @@ This is one of the most useful tables to remember in statistics. Start by identi
 - **Association between categorical variables?** Consider a chi-square test of independence.
 
 **Important:** These are common starting points, not automatic rules. Check the test assumptions, data type, sample design, independence, distribution, sample size, and whether variances can reasonably be treated as equal. For two independent means, Welch's t-test is often a sensible default when equal variances cannot be assumed. For small expected counts in categorical tables, Fisher's exact test may be more appropriate than the chi-square approximation.
-
-The correct test depends on the research question, data type, sampling design, independence, distributional assumptions, and sample size.
 
 ---
 
