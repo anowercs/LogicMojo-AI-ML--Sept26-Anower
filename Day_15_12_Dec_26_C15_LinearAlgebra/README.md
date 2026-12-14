@@ -281,12 +281,10 @@ $$
 Add corresponding positions:
 
 $$
-A+B=
-\begin{bmatrix}
+A+B=\begin{bmatrix}
 1+5&2+6\\
 3+7&4+8
-\end{bmatrix}
-=
+\end{bmatrix}=
 \begin{bmatrix}
 6&8\\
 10&12
@@ -297,13 +295,32 @@ $$
 
 Subtract corresponding positions:
 
-$$A-B=\begin{bmatrix} 1-5&2-6\\3-7&4-8\end{bmatrix}=\begin{bmatrix}-4&-4\\-4&-4\end{bmatrix}$$
+$$
+A-B=\begin{bmatrix}
+1-5&2-6\\
+3-7&4-8
+\end{bmatrix}=
+\begin{bmatrix}
+-4&-4\\
+-4&-4
+\end{bmatrix}
+$$
 
 ### 5.4 Scalar multiplication
 
 Multiply every element by the scalar:
 
-$$2A=2\begin{bmatrix}1&2\\3&4\end{bmatrix}=\begin{bmatrix}2&4\\6&8\end{bmatrix}$$
+$$
+2A=2
+\begin{bmatrix}
+1&2\\
+3&4
+\end{bmatrix}=
+\begin{bmatrix}
+2&4\\
+6&8
+\end{bmatrix}
+$$
 
 ### 5.5 Matrix multiplication
 
