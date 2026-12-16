@@ -1,6 +1,6 @@
 # 13 December 2026 — NumPy and Pandas for AI/ML
 
-> **Class source:** `02-part.ipynb` (Jupyter Notebook, Python 3).
+> **Class source:** `13_dec_np_pd.ipynb` (Jupyter Notebook, Python 3).
 >
 > This README documents the actual notebook exercises first. A separate section adds important NumPy and Pandas tools that are commonly needed in AI/ML workflows. Those additional functions are clearly marked as **extra learning**, not as exercises shown in the notebook.
 
