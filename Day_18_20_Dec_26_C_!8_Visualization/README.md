@@ -1,6 +1,6 @@
 # 20 December 2026 — Data Visualization with Python
 
-> **Source:** `20 Dec(1).ipynb`  
+> **Source:** `20 Dec.ipynb`  
 > **Scope:** This README documents only the contents of the shorter, corrected notebook supplied for this class. It focuses on data visualization using Matplotlib, Seaborn, and Plotly. It does not include the additional Python, statistics, NumPy, or Pandas material from the earlier, longer notebook.
 
 ---
